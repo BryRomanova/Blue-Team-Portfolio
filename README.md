@@ -70,12 +70,7 @@ This repository is organized into cybersecurity domains, containing practical ex
   <i>Completed training programs and credentials are listed separately from professional certifications.</i>
 </p>
 
-## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BryRomanova&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BryRomanova&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
 ## 🚀 Objective
 
